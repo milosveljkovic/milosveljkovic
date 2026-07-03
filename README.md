@@ -31,6 +31,7 @@ I like working close to the runtime layer: automation, orchestration, platform t
 
 ### Featured work
 
+- [Notifai](https://github.com/milosveljkovic/notifai) — Chrome Extension for getting a notification when your AI chats finish
 - [VaultView](https://github.com/milosveljkovic/vaultview) — Hashicorp Vault TUI
 - [AWS Downsclaer](https://github.com/milosveljkovic/aws-downscaler) — AWS Downscaler to scale-down/up infra parts in order to save some money
 - [Clean Gin](https://github.com/milosveljkovic/clean-gin) — Some golang example of gin architecture
